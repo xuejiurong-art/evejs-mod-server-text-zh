@@ -1,0 +1,42 @@
+{
+  "author": {
+    "id": "au-mxorr4v0fy6q",
+    "keyId": "590cca4b8a2a",
+    "name": "Aiby"
+  },
+  "category": "工具",
+  "changelog": "",
+  "conflicts": [],
+  "delisted": false,
+  "description": "将服务端下发的玩家可见英文提示汉化为中文，术语对齐 EVE 官方译法。覆盖停靠、星门、市场、主权、深渊、GM 命令等 273 条提示，通过注入总线在内存中替换，不落盘改服务端文件。",
+  "displayName": "服务端文本汉化",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.0/server-text-zh-1.0.0.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261130.x"
+  ],
+  "featured": false,
+  "highlights": [],
+  "history": [],
+  "id": "server-text-zh",
+  "publishedAt": "2026-12-16",
+  "readme": [
+    "把 EvEJS 服务端下发给客户端、但仍是英文的玩家提示，汉化为简体中文。"
+  ],
+  "repo": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh",
+  "requiresRestart": true,
+  "sha256": "2c94c44fb75ddedc9391d1d95caaa17583d6ef0fb25a61aca49d0b4b98fd9a2f",
+  "sizeBytes": 65299,
+  "tags": [
+    "汉化",
+    "中文",
+    "本地化",
+    "服务端文本"
+  ],
+  "version": "1.0.0"
+}
