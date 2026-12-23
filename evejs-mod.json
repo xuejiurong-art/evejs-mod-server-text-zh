@@ -5,7 +5,7 @@
     "name": "Aiby"
   },
   "category": "工具",
-  "changelog": "持续更新",
+  "changelog": "新增 445 条精确字面量替换，翻译表从 210 文件 / 2486 条 → 268 文件 / 2930 条\n重点补齐了原先整批遗漏的：corpRegistryRuntime.js 联盟创建错误表、忠诚点转账、AIR 补给箱、专属货舱限制、舰船涂装/战术姿态、虫洞与跃迁极化、诱导信标/跳跃桥、资产安全回收、母星炮台与压缩阵列、货物寄存、钱包账目描述、技能计划、阵营战争、破解命令用法等\n命令名、参数、专有名词与 ${} 插值一律保留原样，与既有译法对齐",
   "conflicts": [],
   "delisted": false,
   "description": "将服务端下发的玩家可见英文提示汉化为中文，术语对齐 EVE 官方译法。覆盖停靠、星门、市场、主权、深渊、GM 命令等 273 条提示，通过注入总线在内存中替换，不落盘改服务端文件。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.3/server-text-zh-1.0.3.zip"
+      "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.4/server-text-zh-1.0.4.zip"
     }
   ],
   "evejsVersions": [
@@ -24,19 +24,19 @@
   "highlights": [],
   "history": [],
   "id": "server-text-zh",
-  "publishedAt": "2026-12-20",
+  "publishedAt": "2026-12-23",
   "readme": [
     "把 EvEJS 服务端下发给客户端、但仍是英文的玩家提示，汉化为简体中文。"
   ],
   "repo": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh",
   "requiresRestart": true,
-  "sha256": "bb222915b005f9c67ed0235a12a547111f6b3f8d66d0cf646bb7d4acf7ab2621",
-  "sizeBytes": 421000,
+  "sha256": "90c4c31f89ebdcdb06d7c6c1c0e1cd33be4b2d8135a56067834953da54cb7919",
+  "sizeBytes": 538312,
   "tags": [
     "汉化",
     "中文",
     "本地化",
     "服务端文本"
   ],
-  "version": "1.0.3"
+  "version": "1.0.4"
 }
