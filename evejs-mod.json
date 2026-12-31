@@ -5,38 +5,38 @@
     "name": "Aiby"
   },
   "category": "工具",
-  "changelog": "新增 445 条精确字面量替换，翻译表从 210 文件 / 2486 条 → 268 文件 / 2930 条\n重点补齐了原先整批遗漏的：corpRegistryRuntime.js 联盟创建错误表、忠诚点转账、AIR 补给箱、专属货舱限制、舰船涂装/战术姿态、虫洞与跃迁极化、诱导信标/跳跃桥、资产安全回收、母星炮台与压缩阵列、货物寄存、钱包账目描述、技能计划、阵营战争、破解命令用法等\n命令名、参数、专有名词与 ${} 插值一律保留原样，与既有译法对齐",
+  "changelog": "1. 兼容版本对齐新服务端 261223.x（EveJS 261223.2）。\n2. 汉化条目由 3042 条扩充到 3558 条，覆盖 330 个服务端源文件：补齐新版 261223.2 新增文案，并全量补漏钱包/账本描述、通知与报错、命令回复与用法、装配拒绝提示、欢迎邮件、虫洞信息窗、星门涂装预览、/help 说明文字等。\n3. 继续修复残留英文提示，含带变量的模板句（此前未覆盖），后续扫描后玩家可见残留仅剩按英文名匹配的物品名与内部协议串（有意保留）。\n4. 重新签名发布，加载逻辑与用法不变，重启服务端生效。",
   "conflicts": [],
   "delisted": false,
-  "description": "将服务端下发的玩家可见英文提示汉化为中文，术语对齐 EVE 官方译法。覆盖停靠、星门、市场、主权、深渊、GM 命令等 273 条提示，通过注入总线在内存中替换，不落盘改服务端文件。",
+  "description": "将服务端下发的玩家可见英文提示汉化为中文，术语对齐 EVE 官方译法。覆盖停靠、星门、市场、主权、深渊、GM 命令、钱包账本、通知与帮助等 3558 条提示（330 个源文件），通过注入总线在内存中替换，不落盘改服务端文件。",
   "displayName": "服务端文本汉化",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.4/server-text-zh-1.0.4.zip"
+      "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.5/server-text-zh-1.0.5.zip"
     }
   ],
   "evejsVersions": [
-    "261130.x"
+    "261223.x"
   ],
   "featured": false,
   "highlights": [],
   "history": [],
   "id": "server-text-zh",
-  "publishedAt": "2026-12-23",
+  "publishedAt": "2026-12-31",
   "readme": [
     "把 EvEJS 服务端下发给客户端、但仍是英文的玩家提示，汉化为简体中文。"
   ],
   "repo": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh",
   "requiresRestart": true,
-  "sha256": "90c4c31f89ebdcdb06d7c6c1c0e1cd33be4b2d8135a56067834953da54cb7919",
-  "sizeBytes": 538312,
+  "sha256": "5fc7b7c0a3ce532fb60696940127a919d51337141df71bdea33b86eb1ba65fe6",
+  "sizeBytes": 564777,
   "tags": [
     "汉化",
     "中文",
     "本地化",
     "服务端文本"
   ],
-  "version": "1.0.4"
+  "version": "1.0.5"
 }
